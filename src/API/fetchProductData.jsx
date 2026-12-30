@@ -2,7 +2,7 @@ import axios from "axios";
 
 export const fetchProductData = async (category, token) => {
     try {
-        const response = await axios.get("http://localhost:8080/fetchProductData", {
+        const response = await axios.get("https://groceries-shop-1.onrender.com/", {
             params: { category },
             headers: {
                 "Content-Type": "application/json",
